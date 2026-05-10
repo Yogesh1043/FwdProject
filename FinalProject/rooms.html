@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | Vayu Mahal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="General.css" rel="stylesheet">
+    <link href="Sub-Heading-intro.css" rel="stylesheet">
+    <style>
+        /* Suites Gallery Grid */
+        .suites-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto 80px auto;
+            padding: 0 20px;
+        }
+
+        .suite-card {
+            text-align: center;
+        }
+
+        .suite-card img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .suite-card img:hover {
+            transform: scale(1.03); /* Slight zoom on hover */
+        }
+
+        .suite-card h3 {
+            font-size: 1.5rem;
+            color: #2c2c2c;
+            margin-top: 20px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Amenities Section */
+        .amenities-wrapper {
+            background-color: #ffffff;
+            border-top: 1px solid #eaeaea;
+            padding: 70px 20px;
+        }
+
+        .amenities-header {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: #4a3b2c;
+            margin-bottom: 50px;
+            margin-top: 0;
+            font-weight: normal;
+        }
+
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            max-width: 1300px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .amenity-category h4 {
+            color: #a88b5e;
+            font-size: 1.2rem;
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .amenity-category ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .amenity-category ul li {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 10px;
+            line-height: 1.4;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        /* Royal gold star bullet points */
+        .amenity-category ul li::before {
+            content: "✦";
+            color: #a88b5e;
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hotel-name">Vayu Mahal</h1>
+        <p class="subtitle">The Luxury Heritage Hotel</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="rooms.html">Rooms and Suites</a></li>
+            <li><a href="dining.html">Dining and Banquets</a></li>
+            <li><a href="corporate.html">Event and Conferences</a></li>
+            <li><a href="weddings.html">Royal Wedding</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="intro-section">
+            <h2>The Royal Experience</h2>
+            <p>Indulge in regal luxury with our exquisite suites at Vayu Mahal. Each suite is a blend of historic charm and modern comfort, offering a lavish retreat for discerning travelers. With opulent décor, spacious interiors, and personalized service, our suites promise an unforgettable experience amidst the grandeur of Rajasthan's heritage. Embrace the royal treatment and immerse yourself in the palatial elegance of Vayu Mahal's suites.</p>
+        </section>
+
+        <section class="suites-grid">
+            <div class="suite-card">
+                <img src="PalaceRoom.png" alt="Palace Room">
+                <h3>Palace Room</h3>
+            </div>
+            <div class="suite-card">
+                <img src="HistoricRoom.png" alt="Historic Suite">
+                <h3>Historic Suite</h3>
+            </div>
+            <div class="suite-card">
+                <img src="MaharajaSuite.png" alt="Maharaja Suite">
+                <h3>Maharaja Suite</h3>
+            </div>
+            <div class="suite-card">
+                <img src="MaharaniRoom.png" alt="Maharani Suite">
+                <h3>Maharani Suite</h3>
+            </div>
+            <div class="suite-card">
+                <img src="RoyalRoom.png" alt="Royal Suite">
+                <h3>Royal Suite</h3>
+            </div>
+        </section>
+
+        <section class="amenities-wrapper">
+            <h2 class="amenities-header">Palace Amenities & Services</h2>
+            
+            <div class="amenities-grid">
+                
+                <div class="amenity-category">
+                    <h4>Guest Services</h4>
+                    <ul>
+                        <li>Newspaper</li>
+                        <li>24-Hour Front Desk</li>
+                        <li>Florist</li>
+                        <li>Travel Desk</li>
+                        <li>Complimentary shoeshine</li>
+                        <li>Outdoor parking (self & valet)</li>
+                        <li>Babysitting (on request)</li>
+                        <li>Express Check-In</li>
+                        <li>Doctor on call</li>
+                        <li>Laundry Service</li>
+                        <li>24-Hour Concierge Service</li>
+                        <li>Safe Deposit Boxes</li>
+                        <li>Medical Services Available</li>
+                        <li>Dry Cleaning and Laundry</li>
+                        <li>Complimentary Wi-Fi</li>
+                        <li>Multi-lingual Staff</li>
+                    </ul>
+                </div>
+
+                <div class="amenity-category">
+                    <h4>Room Amenities</h4>
+                    <ul>
+                        <li>Free Newspaper</li>
+                        <li>In-Room Safe</li>
+                        <li>Tea / Coffee making facility</li>
+                        <li>Individual temperature control</li>
+                        <li>Central Air Conditioning</li>
+                        <li>Packaged drinking water</li>
+                        <li>Hair Dryer (on request)</li>
+                        <li>Iron & Ironing board (on request)</li>
+                        <li>Landline telephone (direct dialing)</li>
+                        <li>Satellite television</li>
+                        <li>Extra Duvets</li>
+                        <li>Wake-up Service</li>
+                        <li>55-inch LED display television</li>
+                        <li>Fruit Basket on arrival</li>
+                        <li>Heritage Room Key</li>
+                        <li>Luxurious bedding</li>
+                    </ul>
+                </div>
+
+                <div class="amenity-category">
+                    <h4>Transportation</h4>
+                    <ul>
+                        <li>Valet Parking Facilities (Complimentary)</li>
+                        <li>Sightseeing (Chargeable)</li>
+                        <li>Airport Transportation (Chargeable)</li>
+                    </ul>
+                </div>
+
+                <div class="amenity-category">
+                    <h4>Recreational</h4>
+                    <ul>
+                        <li>Swimming Pool</li>
+                        <li>Gymnasium</li>
+                        <li>Snooker</li>
+                        <li>Table Tennis</li>
+                        <li>Carrom Board & Chess</li>
+                        <li>Kite Flying</li>
+                    </ul>
+                </div>
+
+                <div class="amenity-category">
+                    <h4>Dining</h4>
+                    <ul>
+                        <li>24-Hour In-Room Dining</li>
+                        <li>Fruit Basket</li>
+                        <li>Coffee and Tea Maker</li>
+                        <li>Morning Breakfast</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

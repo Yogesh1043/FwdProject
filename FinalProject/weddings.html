@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Weddings | Vayu Mahal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="General.css" rel="stylesheet">
+    <link href="Sub-Heading-intro.css" rel="stylesheet">
+    <style>
+        /* 9-Image Wedding Gallery Grid */
+        .weddings-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 Columns for perfect symmetry */
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto 80px auto;
+            padding: 0 20px;
+        }
+
+        .weddings-gallery img {
+            width: 100%;
+            aspect-ratio: 3/2; /* Keeps all 9 pictures uniform in size */
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .weddings-gallery img:hover {
+            transform: scale(1.03); /* Slight zoom effect when hovering */
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hotel-name">Vayu Mahal</h1>
+        <p class="subtitle">The Luxury Heritage Hotel</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="rooms.html">Rooms and Suites</a></li>
+            <li><a href="dining.html">Dining and Banquets</a></li>
+            <li><a href="corporate.html">Event and Conferences</a></li>
+            <li><a href="weddings.html">Royal Wedding</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="intro-section">
+            <h2>Royal Weddings</h2>
+            <p>Vayu Mahal has proudly organized hundreds of breathtaking weddings over the years, executing each celebration with absolute precision and complete professionalism. Whether you are hosting an intimate gathering of 100 guests or a spectacular grand affair of up to 3,000 guests, our palace provides the ultimate canvas for your special day.</p>
+            <p>We specialize in delivering an authentic, royal Rajputana wedding theme that honors the rich heritage of Rajasthan. While our dedicated in-house team provides world-class services and meticulous event management, we also seamlessly support external staff and planning companies to ensure your vision is realized flawlessly. It is this commitment to excellence that has made Vayu Mahal the premier destination for major business tycoons and elite families to host their monumental family weddings.</p>
+        </section>
+
+        <section class="weddings-gallery">
+            <img src="RoyalWeddingMandap.png" alt="Royal Wedding Mandap">
+            <img src="BridalProcession.png" alt="Bridal Procession">
+            <img src="GrandEveningReception.png" alt="Grand Evening Reception">
+            <img src="PalaceIllumination.png" alt="Palace Illumination">
+            <img src="TraditionalMendiSetup.png" alt="Traditional Mehendi Setup">
+            <img src="LuxuryBanquetDining.png" alt="Luxury Banquet Dining">
+            <img src="GroomArrivingCeremony.png" alt="Groom Arrival Ceremony">
+            <img src="FloralDecoration.png" alt="Floral Decorations">
+            <img src="Coupleatthepalace.png" alt="Couple at the Palace">
+        </section>
+    </main>
+
+</body>
+</html>

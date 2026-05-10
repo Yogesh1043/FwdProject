@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Vayu Mahal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="General.css" rel="stylesheet">
+    
+    <style>
+        /* --- NEW ABOUT US STYLING --- */
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Symmetrical Split: Text Left, Image Right */
+        .history-split {
+            display: flex;
+            align-items: stretch; /* Makes both columns equal height */
+            gap: 50px;
+            margin-bottom: 70px;
+        }
+
+        .history-text {
+            flex: 1; /* Takes up 50% width */
+            text-align: left;
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: #444;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* Centers text vertically if image is taller */
+        }
+
+        .history-text h2 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: #a88b5e;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .history-image-wrapper {
+            flex: 1; /* Takes up 50% width */
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .history-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures image fills the box perfectly without stretching */
+        }
+
+        /* Present Management Section */
+        .present-management {
+            background-color: #ffffff;
+            border: 1px solid #eaeaea;
+            padding: 50px 60px;
+            max-width: 900px;
+            margin: 0 auto 80px auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            border-radius: 4px;
+        }
+
+        .present-management h3 {
+            font-size: 1.8rem;
+            color: #2c2c2c;
+            margin-top: 0;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .present-management p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hotel-name">Vayu Mahal</h1>
+        <p class="subtitle">The Luxury Heritage Hotel</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="rooms.html">Rooms and Suites</a></li>
+            <li><a href="dining.html">Dining and Banquets</a></li>
+            <li><a href="corporate.html">Event and Conferences</a></li>
+            <li><a href="weddings.html">Royal Wedding</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <main class="about-container">
+        
+        <section class="history-split">
+            <div class="history-text">
+                <h2>A Monument to Love</h2>
+                <p>Perched majestically upon the highest cliff of the Aravalli mountain range, Vayu Mahal stands as a timeless testament to a 15th-century royal romance. Commissioned by Raja Ratnagiri of Jaipur, this towering sanctuary was born from his queen's ultimate desire to gaze upon the far reaches of the earth from the sky. The architectural marvel uniquely weaves together the aquatic grace of Udaipur's Jal Mahal, the regal scale of Umaid Bhawan, and the intricate charm of Bikaner's Rampuria Haveli.</p>
+                <p>Its defining landmark, a colossal minar, soars 350 meters above the desert floor, crowned with an ancient telescope. Within its majestic red sandstone walls lie 100 exquisite rooms, originally adorned with antique stones, gold, and precious jewels that brilliantly captured the desert light. Surrounded by lush, symmetrical gardens, grand royal baths, and ancient stepwells, Vayu Mahal remains an unparalleled oasis of grandeur.</p>
+            </div>
+            
+            <div class="history-image-wrapper">
+                <img src="historicalimage.png" alt="Historical View of Vayu Mahal">
+            </div>
+        </section>
+
+        <section class="present-management">
+            <h3>A Living Royal Legacy</h3>
+            <p>In 1976, the heavy wooden doors of Vayu Mahal were opened to the world, transforming this historic fortress into a premier luxury heritage hotel. Today, the estate is meticulously managed by the prestigious Rajputana Corporate Group under the visionary leadership of its Chairman, King Madho Singh, the present ruler of the royal family. Uniquely, Vayu Mahal remains a living palace. The royal family continues to reside in the breathtaking private wing known as the Sheesh Mahal. This active stewardship ensures that the authentic spirit, warmth, and unparalleled elegance of traditional Rajput hospitality are personally preserved and extended to every guest who walks through our royal corridors.</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
+

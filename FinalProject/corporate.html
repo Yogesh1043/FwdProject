@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Conferences | Vayu Mahal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="General.css" rel="stylesheet">
+    <link href="Sub-Heading-intro.css" rel="stylesheet">
+    <style>
+      
+        /* 9-Image Gallery Grid */
+        .events-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 Columns */
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto 80px auto;
+            padding: 0 20px;
+        }
+
+        .events-gallery img {
+            width: 100%;
+            aspect-ratio: 3/2; /* Keeps all 9 pictures uniform in size */
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .events-gallery img:hover {
+            transform: scale(1.03); /* Slight zoom effect when hovering */
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hotel-name">Vayu Mahal</h1>
+        <p class="subtitle">The Luxury Heritage Hotel</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="rooms.html">Rooms and Suites</a></li>
+            <li><a href="dining.html">Dining and Banquets</a></li>
+            <li><a href="corporate.html">Event and Conferences</a></li>
+            <li><a href="weddings.html">Royal Wedding</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="intro-section">
+            <h2>Events & Conferences</h2>
+            <p>For over 50 years, Vayu Mahal has proudly organized hundreds of individual events, corporate conferences, elite gatherings, and institutional summits, offering an unmatched blend of great luxury and authentic royal experiences.</p>
+            <p>Every event is orchestrated with complete professionalism and meticulous attention to detail. Our dedicated team provides every type of activity and service required—including seamless transport, world-class dining and meals, captivating entertainment, and flawless logistics. We ensure that absolutely everything possible is provided to make your gathering a resounding success.</p>
+        </section>
+
+        <section class="events-gallery">
+            <img src="CorporateConference.png" alt="Corporate Conference Setup">
+            <img src="Gala Dinner.png" alt="Gala Dinner Setup">
+            <img src="InstitutionalGatherior.png" alt="Institutional Gathering">
+            <img src="RoyalEntertainment.png" alt="Royal Entertainment">
+            <img src="LuxuryTransport.png" alt="Luxury Transport Service">
+            <img src="BanquetMealService.png" alt="Banquet Meal Service">
+            <img src="OutdoorEvent.png" alt="Outdoor Event Setup">
+            <img src="BanquetMealService.png" alt="Boardroom Meeting">
+            <img src="GrandEventLighting.png" alt="Grand Event Lighting">
+        </section>
+    </main>
+
+</body>
+</html>

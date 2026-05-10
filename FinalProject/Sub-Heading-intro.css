@@ -1,0 +1,23 @@
+.intro-section 
+{
+    max-width: 900px;
+    margin: 0 auto 60px auto;
+    padding: 0 20px;
+}
+
+.intro-section h2 
+{
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    color: #a88b5e;
+    margin-bottom: 20px;
+    margin-top: 0;
+    font-weight: normal;
+}
+
+.intro-section p 
+{
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #555;
+}

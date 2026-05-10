@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Vayu Mahal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="General.css" rel="stylesheet">
+    <style>
+        /* Big Front View Image */
+        .hero-section 
+        {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto 50px auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+        
+        .hero-image 
+        {
+            width: 100%;
+            height: auto;
+            max-height: 70vh;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        /* 6 Smaller Pictures Grid */
+        .gallery-section 
+        {
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            padding: 0 20px;
+        }
+
+        .gallery-grid 
+        {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 20px; 
+        }
+
+        .gallery-grid img 
+        {
+            width: 100%;
+            aspect-ratio: 3/2;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-grid img:hover 
+        {
+            transform: scale(1.02);
+        }
+
+        .image-title 
+        {
+            margin-top: 8px;
+            font-family: sans-serif;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hotel-name">Vayu Mahal</h1>
+        <p class="subtitle">The Luxury Heritage Hotel</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="rooms.html">Rooms and Suites</a></li>
+            <li><a href="dining.html">Dining and Banquets</a></li>
+            <li><a href="corporate.html">Event and Conferences</a></li>
+            <li><a href="weddings.html">Royal Wedding</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-section">
+        <div class="gallery-item">
+            <img src="Gemini_Generated_Image_lp41k5lp41k5lp41.png" alt="Vayu Mahal Grand Front View" class="hero-image">
+            <h2 class="image-title"><u>Welcome to Our Prestigious Establishment</u></h2>
+            <h4 class="image-title">A 1742 sandstone masterpiece born from Maharana Vikram Singh’s vision to create a "Palace of the Infinite Breeze." Perched atop an ancient ridge, this heritage sanctuary was designed with 365 intricate Jharokhas to catch the mountain gales, cooling the marble halls where poets and royalty once gathered. Today, after a meticulous seven-year restoration of its gold-leaf frescoes and silver-filigree doors, Vayu Mahal invites you to step through its Great Gate and become part of a living legend where 18th-century opulence meets the soul of modern luxury.</h4>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="Lobby1.png" alt="Palace Details 1">
+                <p class="image-title">Lobby</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Royal suit.png" alt="Palace Details 2">
+                <p class="image-title">Royal Suite</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Pool.png" alt="Palace Details 3">
+                <p class="image-title">Pool Area</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Viewgarden.png" alt="Palace Details 4">
+                <p class="image-title">Garden View</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Activities.png" alt="Palace Details 5">
+                <p class="image-title">Activities</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Dinning.png" alt="Palace Details 6">
+                <p class="image-title">Dining Room</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

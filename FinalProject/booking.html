@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | Vayu Mahal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="General.css" rel="stylesheet">
+    <link href="Sub-Heading-intro.css" rel="stylesheet">
+    <style>
+
+        /* Pricing Gallery Grid (Matches Rooms Page) */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            padding: 0 20px;
+        }
+
+        .pricing-card {
+            background-color: #ffffff;
+            border: 1px solid #eaeaea;
+            border-radius: 4px;
+            padding-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .pricing-card img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            border-top-left-radius: 4px;
+            border-top-right-radius: 4px;
+        }
+
+        .pricing-card h3 {
+            font-size: 1.4rem;
+            color: #2c2c2c;
+            margin: 15px 0 5px 0;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .pricing-card .price {
+            font-size: 1.2rem;
+            color: #a88b5e;
+            font-weight: 600;
+        }
+
+        /* Booking Form Section */
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto 60px auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border: 1px solid #eaeaea;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            text-align: left;
+        }
+
+        .form-container h3 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3rem;
+            color: #4a3b2c;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #444;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        input[type="text"], input[type="date"], input[type="number"], select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            box-sizing: border-box;
+            background-color: #fdfbf7;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .btn-submit {
+            background-color: #4a3b2c;
+            color: #fff;
+            padding: 15px 30px;
+            border: none;
+            font-size: 1.1rem;
+            font-family: 'Playfair Display', serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn-submit:hover {
+            background-color: #a88b5e;
+        }
+
+        /* Event Contact Block */
+        .event-contact-block {
+            max-width: 800px;
+            margin: 0 auto 80px auto;
+            background-color: #f4f0ea;
+            padding: 40px;
+            border-left: 5px solid #a88b5e;
+            text-align: left;
+        }
+
+        .event-contact-block h4 {
+            font-size: 1.5rem;
+            color: #2c2c2c;
+            margin-top: 0;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .event-contact-block p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 0;
+        }
+
+        .contact-highlight {
+            font-weight: 600;
+            color: #4a3b2c;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1 class="hotel-name">Vayu Mahal</h1>
+        <p class="subtitle">The Luxury Heritage Hotel</p>
+        <script src="reciept.js" defer></script>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="rooms.html">Rooms and Suites</a></li>
+            <li><a href="dining.html">Dining and Banquets</a></li>
+            <li><a href="corporate.html">Event and Conferences</a></li>
+            <li><a href="weddings.html">Royal Wedding</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="intro-section">
+            <h2>Reservations</h2>
+            <p>Welcome to the Vayu Mahal booking portal. Please note that all listed charges are excluding GST. Our pricing is meticulously calculated in accordance with the deep historical significance and the premium, unparalleled luxury experience our guests are going to receive during their stay.</p>
+        </section>
+
+        <section class="pricing-grid">
+            <div class="pricing-card">
+                <img src="PalaceRoom.png" alt="Palace Room">
+                <h3>Palace Room</h3>
+                <div class="price">₹24,000 / night</div>
+            </div>
+            <div class="pricing-card">
+                <img src="HistoricRoom.png" alt="Historic Suite">
+                <h3>Historic Suite</h3>
+                <div class="price">₹30,000 / night</div>
+            </div>
+            <div class="pricing-card">
+                <img src="RoyalRoom.png" alt="Royal Suite">
+                <h3>Royal Suite</h3>
+                <div class="price">₹45,000 / night</div>
+            </div>
+            <div class="pricing-card">
+                <img src="MaharaniRoom.png" alt="Maharani Suite">
+                <h3>Maharani Suite</h3>
+                <div class="price">₹56,000 / night</div>
+            </div>
+            <div class="pricing-card">
+                <img src="MaharajaSuite.png" alt="Maharaja Suite">
+                <h3>Maharaja Suite</h3>
+                <div class="price">₹70,000 / night</div>
+            </div>
+        </section>
+
+        <section class="form-container">
+            <h3>Book Your Royal Stay</h3>
+            <form action="#" method="POST">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="check-in">Check-in Date</label>
+                        <input type="date" id="check-in" name="check-in" >
+                    </div>
+                    <div class="form-group">
+                        <label for="check-out">Check-out Date</label>
+                        <input type="date" id="check-out" name="check-out" >
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="room-selection">Select Accommodation</label>
+                        <select id="room-selection" name="room-selection" >
+                            <option value="" id="0">-- Choose a Room/Suite --</option>
+                            <option value="palace" id="1">Palace Room (₹24,000)</option>
+                            <option value="historic" id="2">Historic Suite (₹30,000)</option>
+                            <option value="royal" id="3">Royal Suite (₹45,000)</option>
+                            <option value="maharani" id="4">Maharani Suite (₹56,000)</option>
+                            <option value="maharaja" id="5">Maharaja Suite (₹70,000)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input type="number" id="guests" name="guests" min="1" max="2" >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="amenities">Extra Amenities & Special Requests</label>
+                    <textarea id="amenities" name="amenities" rows="4" placeholder="Please list any special requirements (charges applied accordingly upon arrival)..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="payment">Method of Payment</label>
+                    <select id="payment" name="payment" >
+                        <option value="" id="0.0">-- Select Payment Method --</option>
+                        <option value="upi" id="UPI">Cashless Option (Available at Reception)</option>
+                        <option value="cash" id="cash">Cash on Arrival</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit" id="confirm-button">Confirm Reservation</button>
+            </form>
+        </section>
+
+        <section class="event-contact-block">
+            <h4>Booking for Events, Halls & Conferences</h4>
+            <p>For large scale events, royal weddings, and corporate conferences, specialized arrangements must be made to ensure flawless execution. Clients must email us detailing their exact needs, guest count, and required logistics.</p>
+            <p>Please send your requirements to <span class="contact-highlight">vayumahal@gmail.com</span> or contact our dedicated events team via WhatsApp or Call at <span class="contact-highlight">+91 7906935678  , +91 3245653567 , +91 3232323233</span>.</p>
+        </section>
+
+    </main>
+</body>
+</html>

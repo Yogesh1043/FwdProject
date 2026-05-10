@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dining & Banquets | Vayu Mahal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link href="General.css" rel="stylesheet">
+    <link href="Sub-Heading-intro.css" rel="stylesheet">
+    <style>
+
+        /* 3 Halls Image Gallery */
+        .halls-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto 80px auto;
+            padding: 0 20px;
+        }
+
+        .hall-card img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .hall-card img:hover {
+            transform: scale(1.02);
+        }
+
+        .hall-card h3 {
+            font-size: 1.4rem;
+            color: #2c2c2c;
+            margin-top: 15px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Venue Details Section */
+        .venue-details-section {
+            background-color: #ffffff;
+            border-top: 1px solid #eaeaea;
+            padding: 70px 20px;
+        }
+
+        .venue-details-header {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: #4a3b2c;
+            margin-bottom: 50px;
+            margin-top: 0;
+            font-weight: normal;
+        }
+
+        .venue-details-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2x2 Grid for 4 locations */
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .detail-card {
+            background-color: #fdfbf7;
+            padding: 30px;
+            border: 1px solid #eaeaea;
+            border-radius: 4px;
+        }
+
+        .detail-card h4 {
+            color: #a88b5e;
+            font-size: 1.5rem;
+            margin-top: 0;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 10px;
+        }
+
+        .detail-card .specs {
+            font-weight: 600;
+            color: #4a3b2c;
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .detail-card p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #555;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hotel-name">Vayu Mahal</h1>
+        <p class="subtitle">The Luxury Heritage Hotel</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="rooms.html">Rooms and Suites</a></li>
+            <li><a href="dining.html">Dining and Banquets</a></li>
+            <li><a href="corporate.html">Event and Conferences</a></li>
+            <li><a href="weddings.html">Royal Wedding</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="intro-section">
+            <h2>Dining</h2>
+            <p>Vayu Mahal is proud to offer exquisite culinary experiences and majestic venues for our guests. For hosting grand dining events and unforgettable banquets, the palace features three primary types of magnificent halls: the Mantrana Hall, the Darbar Hall, and the Sheesh Mahal. Each space offers its own unique historic charm and royal ambiance.</p>
+        </section>
+
+        <section class="halls-gallery">
+            <div class="hall-card">
+                <img src="MantranaHall.png" alt="Mantrana Hall">
+                <h3>Mantrana Hall</h3>
+            </div>
+            <div class="hall-card">
+                <img src="DarbarHall.png" alt="Darbar Hall">
+                <h3>Darbar Hall</h3>
+            </div>
+            <div class="hall-card">
+                <img src="SheeshMahal.png" alt="Sheesh Mahal">
+                <h3>Sheesh Mahal</h3>
+            </div>
+        </section>
+
+        <section class="venue-details-section">
+            <h2 class="venue-details-header">Venue Capacities & Details</h2>
+            
+            <div class="venue-details-grid">
+                
+                <div class="detail-card">
+                    <h4>Darbar Hall</h4>
+                    <div class="specs">Capacity: 1,000 Guests | Total Halls: 2</div>
+                    <p>The Darbar Hall is our largest and most spectacular indoor venue. With vast open spaces, it is perfectly suited for executing large, grand events and royal weddings. Vayu Mahal proudly features two such magnificent Darbar Halls within the palace.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h4>Mantrana Hall</h4>
+                    <div class="specs">Capacity: 200 - 300 Guests | Total Halls: 5</div>
+                    <p>Ideal for mid-sized gatherings, corporate dining, and elegant banquets, the Mantrana Hall provides a highly sophisticated atmosphere. We offer five distinct Mantrana Halls across the property to accommodate multiple exclusive events simultaneously.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h4>Sheesh Mahal</h4>
+                    <div class="specs">Capacity: 400 Guests | Total Halls: 1</div>
+                    <p>A truly captivating and unique venue, the Sheesh Mahal is adorned with intricate mirror work that reflects the royal heritage of Rajasthan. There is only one such historic hall in the entire palace, making it a highly sought-after location for prestigious events.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h4>The Royal Lake Area</h4>
+                    <div class="specs">Capacity: 1,000 - 2,000 Guests | Setting: Outdoor</div>
+                    <p>For those who prefer dining under the stars, the expansive spaces near the palace's serene lake area offer a breathtaking outdoor setting. As a seamless part of the palace grounds, this area can easily accommodate massive, open-air celebrations.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
